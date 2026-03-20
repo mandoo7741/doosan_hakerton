@@ -1,0 +1,12 @@
+build/
+devel/
+install/
+*.o
+*.so
+build/
+devel/
+install/
+log/
+*.o
+*.so
+*.a
